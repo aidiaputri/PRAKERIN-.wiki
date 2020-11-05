@@ -25,11 +25,13 @@
 
 
 6. Hasilnya
+
 ![](https://1.bp.blogspot.com/-RuXRBGbCyKQ/X6OzQt9lW4I/AAAAAAAABxo/LXtSafHkPr4ZDWn-Fv1yDspFV6vkx6LFQCLcBGAsYHQ/s374/Screenshot_11.png)
 
 
 
 7. Untuk divisi 2
+
 ![](https://1.bp.blogspot.com/-C3Q5bfGROaU/X6OzhQOf1BI/AAAAAAAABx0/Pg0FzU7TB7oeOfcHxReMHOyZTqvKgYCbACLcBGAsYHQ/s683/Screenshot_2.png)
 ![](https://1.bp.blogspot.com/-jXd5P5HeVbs/X6OzlL0qJfI/AAAAAAAABx4/vfzTL5AeKQMEISRJU3fq2qUx6UGyWszpACLcBGAsYHQ/s690/Screenshot_12.png)
 
@@ -38,12 +40,14 @@
 
 
 8. Divisi 3
+
 ![](https://1.bp.blogspot.com/-woJBJm3qGhY/X6O0CIUtKfI/AAAAAAAAByE/bcndgAoUssMVPSZQaLpQI38KjSBShbCfgCLcBGAsYHQ/s651/Screenshot_3.png)
 ![](https://1.bp.blogspot.com/-mDb-k0WHRiA/X6O0EoMfT2I/AAAAAAAAByM/7Q_eg8TSMxUFkFglMrYaned7bzOk7OoAQCLcBGAsYHQ/s697/Screenshot_13.png)
 
 
 
 9. Divisi 4
+
 ![](https://1.bp.blogspot.com/-ITSP9JCkLaE/X6O0fzJoW8I/AAAAAAAAByg/keoqU9oxdd4AHACL13imx7HuaU2ANvLyQCLcBGAsYHQ/s743/Screenshot_4.png)
 ![](https://1.bp.blogspot.com/-oUTuVGjmqoc/X6O0icG59uI/AAAAAAAAByk/fvwWWNCWo_8WDxZBQwaKj7qufEpIBAI9QCLcBGAsYHQ/s701/Screenshot_14.png)
 
