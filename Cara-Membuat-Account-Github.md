@@ -4,7 +4,7 @@
 
 
 
-2. Ketik link https://github.com/
+2. Buka link https://github.com/
 
 ![](https://1.bp.blogspot.com/-9um036TPgRE/X6PID7rROmI/AAAAAAAAB0k/oe2lolLQchMb-Zc5NGOzMAsbwZ3krsQPwCLcBGAsYHQ/s1324/Screenshot_2.png)
 
