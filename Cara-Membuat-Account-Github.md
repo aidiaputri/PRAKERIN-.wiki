@@ -83,7 +83,7 @@
 
 ![](https://1.bp.blogspot.com/-BSY9oRbovcY/X6POjB1DkFI/AAAAAAAAB3E/wfkdYc29I8kc_XIcqIvSP1L4svJ3xzZKwCLcBGAsYHQ/s1320/Screenshot_19.png)
 
-19. Inilah tampilan nya.
+19. seperti inilah tampilan nya.
 
 ![](https://1.bp.blogspot.com/-Ad18kqlJ_pw/X6POpDzkKvI/AAAAAAAAB3I/Wryde6tG830XmW1HtckLfsWb3pgKTmObACLcBGAsYHQ/s1301/Screenshot_20.png)
 
