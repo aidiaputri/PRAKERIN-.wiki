@@ -3,11 +3,11 @@ Rumus IF merupakan salah satu dari fungsi logika yang berfungsi mencari nilai de
 
 Rumus : **=IF(Logical_Test;Value_If_True;IF(Logical_Test;Value_If_True;Value_If_False))**
 
-Soal logika :
+Contoh Soal Penggunaan Rumus IG Ganda :
 
-* Jika rata - rata nilai siswa lebih dari 80, maka keterangan predikat **Baik**.
-* Jika rata - rata nilai siswa lebih dari 78, maka keterangan predikat **cukup**.
-* Jika rata - rata nilai siswa kurang dari 78, maka keterangan predikat **kurang**.
+* Jika rata - rata nilai siswa lebih dari 80, maka hasil keterangan predikat **Baik**.
+* Jika rata - rata nilai siswa lebih dari 78, maka hasil keterangan predikat **cukup**.
+* Jika rata - rata nilai siswa kurang dari 78, maka hasil keterangan predikat **kurang**.
 
 ![](https://1.bp.blogspot.com/-Igw890_oZdc/YC4YFXJloSI/AAAAAAAACiQ/Fw8oZGGKtlghjJX2a3BtyvBPsARSSs4-wCLcBGAsYHQ/s1104/Screenshot_9.png)
 
