@@ -18,7 +18,7 @@ Soal :
 ![](https://1.bp.blogspot.com/-rGsL7jFs23I/YDfKMoTrPzI/AAAAAAAACjA/8OR4s20FpSsXoLzhL9DM5OptNQZ76mrjACLcBGAsYHQ/s1345/Screenshot_1.png)
 
 
-Bentuk penulisan formula rumus =IF(J4>=0;IF(J4<=59;"E";IF(J4<=69;"D";IF(J4<=79;"C";IF(J4<=89;"B";IF(J4<=100;"A")))))), Kemudian jika sudah mendapatkan hasil lakukan drag dari sel K4 sampai K14.
+Bentuk penulisan formula rumus **=IF(J4>=0;IF(J4<=59;"E";IF(J4<=69;"D";IF(J4<=79;"C";IF(J4<=89;"B";IF(J4<=100;"A"))))))**, Kemudian jika sudah mendapatkan hasil lakukan drag dari sel **K4** sampai **K14**.
 
 ![](https://1.bp.blogspot.com/-OIbnUlfmVKA/YDfKSvsX2bI/AAAAAAAACjE/Cn8njTTRBpkA8hYJhp--eUdCcbeLK-c4wCLcBGAsYHQ/s1345/Screenshot_2.png)
 
@@ -33,14 +33,14 @@ Rumus IF merupakan salah satu dari fungsi logika yang berfungsi mencari nilai de
 
 Soal logika :
 
-**Jika rata - rata nilai seorang siswa lebih dari **79**, maka hasil keterangan predikat **Baik**.
-**Jika rata - rata nilai seorang siswa lebih dari **70**, maka hasil keterangan predikat **cukup**.
-**Jika rata - rata nilai seorang siswa kurang dari **70**, maka hasil keterangan predikat **kurang**.
+* Jika rata - rata nilai seorang siswa lebih dari **79**, maka hasil keterangan predikat **Baik**.
+* Jika rata - rata nilai seorang siswa lebih dari **70**, maka hasil keterangan predikat **cukup**.
+* Jika rata - rata nilai seorang siswa kurang dari **70**, maka hasil keterangan predikat **kurang**.
 
 ![](https://1.bp.blogspot.com/-HZ3Xe0Txqyk/YDfKgRqoqOI/AAAAAAAACjQ/x3aKN3TByREThh7zQJ5y8YMVLmmGshTsQCLcBGAsYHQ/s1342/Screenshot_3.png)
 
 
-Bentuk Penulisan Formula Rumus : =IF(J4>79;"BAIK";IF(J4<79;"CUKUP";"KURANG")) , kemudian lakukan drag dari L4 hingga L14.
+Bentuk Penulisan Formula Rumus : **=IF(J4>79;"BAIK";IF(J4<79;"CUKUP";"KURANG"))** , kemudian lakukan drag dari **L4** hingga **L14**.
 
 ![](https://1.bp.blogspot.com/-96BS84MzR_Y/YDfKn5nJ6_I/AAAAAAAACjY/Xjli1ef_T7UXfq05jqOtSCZdT1LBnRCjgCLcBGAsYHQ/s1342/Screenshot_4.png)
 
